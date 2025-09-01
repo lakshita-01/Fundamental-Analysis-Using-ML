@@ -1,0 +1,56 @@
+{
+  "TCS": {
+    "company_id": "TCS",
+    "company_name": "Tata Consultancy Services",
+    "balance_sheet": {
+      "total_assets": 1500000,
+      "total_liabilities": 800000,
+      "shareholders_equity": 700000
+    },
+    "profit_loss": {
+      "revenue": 2200000,
+      "net_profit": 380000,
+      "operating_profit": 450000
+    },
+    "cash_flow": {
+      "operating_cash_flow": 420000,
+      "investing_cash_flow": -150000,
+      "financing_cash_flow": -180000
+    },
+    "ratios": {
+      "roe": 25.4,
+      "profit_growth": 18.2,
+      "sales_growth": 15.8,
+      "dividend_yield": 3.2,
+      "debt_to_equity": 0.2,
+      "current_ratio": 2.1
+    }
+  },
+  "HDFCBANK": {
+    "company_id": "HDFCBANK",
+    "company_name": "HDFC Bank Limited",
+    "balance_sheet": {
+      "total_assets": 2100000,
+      "total_liabilities": 1800000,
+      "shareholders_equity": 300000
+    },
+    "profit_loss": {
+      "revenue": 180000,
+      "net_profit": 42000,
+      "operating_profit": 58000
+    },
+    "cash_flow": {
+      "operating_cash_flow": 65000,
+      "investing_cash_flow": -25000,
+      "financing_cash_flow": -30000
+    },
+    "ratios": {
+      "roe": 19.8,
+      "profit_growth": 22.1,
+      "sales_growth": 12.4,
+      "dividend_yield": 1.8,
+      "debt_to_equity": 0.1,
+      "current_ratio": 1.8
+    }
+  }
+}

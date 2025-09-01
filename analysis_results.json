@@ -1,0 +1,154 @@
+[
+  {
+    "company_id": "ADANI",
+    "metrics": {
+      "roe": 22.84,
+      "profit_growth": 0.28,
+      "sales_growth": 16.39,
+      "dividend_yield": 3.63,
+      "debt_to_equity": 0.63,
+      "current_ratio": 2.05
+    },
+    "pros": [
+      "Company has a good return on equity (ROE) track record: 22.84% ROE",
+      "Company's median sales growth is 16.39% of last 10 years",
+      "Company has been maintaining a healthy dividend payout of 3.63%"
+    ],
+    "cons": [
+      "Declining profit margins indicate operational challenges."
+    ],
+    "overall_score": 56.37,
+    "analysis_timestamp": "2025-08-30 15:29:33",
+    "stored_at": "2025-08-30T15:29:33.439360"
+  },
+  {
+    "company_id": "WIPRO",
+    "metrics": {
+      "roe": 26.21,
+      "profit_growth": 27.25,
+      "sales_growth": 34.65,
+      "dividend_yield": 3.78,
+      "debt_to_equity": 0.13,
+      "current_ratio": 2.56
+    },
+    "pros": [
+      "Company has a good return on equity (ROE) track record: 26.21% ROE",
+      "Company's median sales growth is 34.65% of last 10 years",
+      "Company has delivered good profit growth of 27.25%"
+    ],
+    "cons": [
+      "Declining profit margins indicate operational challenges."
+    ],
+    "overall_score": 65.08,
+    "analysis_timestamp": "2025-08-30 15:42:11",
+    "stored_at": "2025-08-30T15:42:11.386465"
+  },
+  {
+    "company_id": "ADANIGREEN",
+    "metrics": {
+      "roe": 37.75,
+      "profit_growth": 7.7,
+      "sales_growth": 25.45,
+      "dividend_yield": 4.89,
+      "debt_to_equity": 0.84,
+      "current_ratio": 2.33
+    },
+    "pros": [
+      "Company has a good return on equity (ROE) track record: 37.75% ROE",
+      "Company's median sales growth is 25.45% of last 10 years",
+      "Company has been maintaining a healthy dividend payout of 4.89%"
+    ],
+    "cons": [
+      "Company has a low return on equity of 37.75% over last 3 years."
+    ],
+    "overall_score": 64.13,
+    "analysis_timestamp": "2025-08-30 15:42:49",
+    "stored_at": "2025-08-30T15:42:50.007690"
+  },
+  {
+    "company_id": "BPCL",
+    "metrics": {
+      "roe": 43.32,
+      "profit_growth": 14.66,
+      "sales_growth": 29.17,
+      "dividend_yield": 3.09,
+      "debt_to_equity": 1.46,
+      "current_ratio": 2.67
+    },
+    "pros": [
+      "Company has a good return on equity (ROE) track record: 43.32% ROE",
+      "Company's median sales growth is 29.17% of last 10 years",
+      "Company has delivered good profit growth of 14.66%"
+    ],
+    "cons": [
+      "Company has high debt levels affecting financial stability."
+    ],
+    "overall_score": 68.98,
+    "analysis_timestamp": "2025-08-30 15:45:11",
+    "stored_at": "2025-08-30T15:45:11.563247"
+  },
+  {
+    "company_id": "HDFC",
+    "metrics": {
+      "roe": 38.02,
+      "profit_growth": -3.34,
+      "sales_growth": 2.43,
+      "dividend_yield": 4.25,
+      "debt_to_equity": 1.75,
+      "current_ratio": 1.08
+    },
+    "pros": [
+      "Company has a good return on equity (ROE) track record: 38.02% ROE",
+      "Company has been maintaining a healthy dividend payout of 4.25%"
+    ],
+    "cons": [
+      "The company has delivered a poor sales growth of 2.43% over past five years.",
+      "Company has high debt levels affecting financial stability."
+    ],
+    "overall_score": 59.44,
+    "analysis_timestamp": "2025-08-30 16:01:49",
+    "stored_at": "2025-08-30T16:01:49.488641"
+  },
+  {
+    "company_id": "TCS",
+    "metrics": {
+      "roe": 23.22,
+      "profit_growth": -1.6,
+      "sales_growth": 14.68,
+      "dividend_yield": 2.69,
+      "debt_to_equity": 0.31,
+      "current_ratio": 2.19
+    },
+    "pros": [
+      "Company has a good return on equity (ROE) track record: 23.22% ROE",
+      "Company's median sales growth is 14.68% of last 10 years"
+    ],
+    "cons": [
+      "Company is not paying out dividend."
+    ],
+    "overall_score": 54.82,
+    "analysis_timestamp": "2025-08-30 16:08:41",
+    "stored_at": "2025-08-30T16:08:41.088651"
+  },
+  {
+    "company_id": "HDFCBANK",
+    "metrics": {
+      "roe": 49.32,
+      "profit_growth": 16.1,
+      "sales_growth": 5.64,
+      "dividend_yield": 1.05,
+      "debt_to_equity": 0.66,
+      "current_ratio": 2.21
+    },
+    "pros": [
+      "Company has a good return on equity (ROE) track record: 49.32% ROE",
+      "Company has delivered good profit growth of 16.1%"
+    ],
+    "cons": [
+      "The company has delivered a poor sales growth of 5.64% over past five years."
+    ],
+    "overall_score": 63.71,
+    "analysis_timestamp": "2025-08-30 16:08:43",
+    "stored_at": "2025-08-30T16:08:43.150505"
+  }
+]
